@@ -1,0 +1,35 @@
+# Secrets: never commit these
+.env
+.env.*
+!.env.example
+.aws/
+*.pem
+*.key
+*.p8
+*.p12
+*.jks
+*.mobileprovision
+credentials.json
+
+# App (Expo)
+node_modules/
+.expo/
+expo-env.d.ts
+web-and-app/dist/
+web-and-app/web-build/
+web-and-app/ios/
+web-and-app/android/
+*.tsbuildinfo
+npm-debug.*
+.metro-health-check*
+
+# Server (Spring Boot)
+server/target/
+
+# Editors, local tools and operating systems
+.idea/
+*.iml
+.vscode/
+.claude/
+.DS_Store
+Thumbs.db
